@@ -15,8 +15,8 @@
   <a href="https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/tag/v2.0.0">
     <img src="https://img.shields.io/badge/Release-v2.0.0-2DD4A8?style=for-the-badge" alt="Release v2.0.0" />
   </a>
-  <a href="https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/tag/v0.1.0">
-    <img src="https://img.shields.io/badge/Desktop%20USB%20Installer-v0.1.0-111827?style=for-the-badge" alt="Desktop USB Installer" />
+  <a href="https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/tag/v0.2.0">
+    <img src="https://img.shields.io/badge/Desktop%20USB%20Installer-v0.2.0-111827?style=for-the-badge" alt="Desktop USB Installer" />
   </a>
   <img src="https://img.shields.io/badge/iOS-17.0%2B-0b0d14?style=for-the-badge" alt="iOS 17.0+" />
   <img src="https://img.shields.io/badge/Android-8.0%2B-0b0d14?style=for-the-badge" alt="Android 8.0+" />
@@ -44,20 +44,20 @@
 
 | Platform | Method | Package | Size | Direct Link |
 | :--- | :--- | :--- | :---: | :--- |
-| **iOS** (`17.0+`) | **Desktop USB Installer** (Windows) | `.exe` / `.msi` | `5.3 MB` | [Download Windows Installer](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/download/v0.1.0/FlowDownload-Installer-v0.1.0-windows-x64.exe) |
-| **iOS** (`17.0+`) | **Desktop USB Installer** (macOS) | `.dmg` | `7.6 MB` | [Download macOS Installer](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/download/v0.1.0/FlowDownload-Installer-v0.1.0-macos-arm64.dmg) |
+| **iOS** (`17.0+`) | **Desktop USB Installer** (Windows) | `.exe` / `.msi` | `5.3 MB` | [Download Windows Installer](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/download/v0.2.0/FlowDownload-Installer-v0.2.0-windows-x64.exe) |
+| **iOS** (`17.0+`) | **Desktop USB Installer** (macOS) | `.dmg` | `7.6 MB` | [Download macOS Installer](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/download/v0.2.0/FlowDownload-Installer-v0.2.0-macos-arm64.dmg) |
 | **iOS** (`17.0+`) | **Direct IPA** (TrollStore / Sideloadly / Feather) | `.ipa` | `12.7 MB` | [Download FlowDownload-v2.0.0.ipa](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.ipa) |
 | **Android** (`8.0+`) | **Direct APK** (`arm64-v8a` &amp; `x86_64`) | `.apk` | `26.4 MB` | [Download FlowDownload-v2.0.0.apk](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.apk) |
 
 ### 1. iOS via Windows (Desktop USB Installer)
 1. Ensure **Apple Devices** (or iTunes) is installed on Windows for Apple USB driver support.
-2. Download and run [FlowDownload-Installer-v0.1.0-windows-x64.exe](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/download/v0.1.0/FlowDownload-Installer-v0.1.0-windows-x64.exe) (or `.msi` from [Installer Releases](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/tag/v0.1.0)).
+2. Download and run [FlowDownload-Installer-v0.2.0-windows-x64.exe](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/download/v0.2.0/FlowDownload-Installer-v0.2.0-windows-x64.exe) (or `.msi` from [Installer Releases](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/tag/v0.2.0)).
 3. Connect your iPhone via USB and tap **Trust This Computer**.
 4. Pick an App ID profile (**Full**, **Share Only**, or **Core**), sign in with your Apple ID + 6-digit 2FA code, and wait for installation to finish.
 5. On first sideload: enable **Developer Mode** (*Settings → Privacy & Security → Developer Mode*) and trust your Apple ID (*Settings → General → VPN & Device Management*).
 
 ### 2. iOS via macOS (Desktop USB Installer)
-1. Download [FlowDownload-Installer-v0.1.0-macos-arm64.dmg](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/download/v0.1.0/FlowDownload-Installer-v0.1.0-macos-arm64.dmg) and drag **FlowDownload Installer** to Applications.
+1. Download [FlowDownload-Installer-v0.2.0-macos-arm64.dmg](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/download/v0.2.0/FlowDownload-Installer-v0.2.0-macos-arm64.dmg) and drag **FlowDownload Installer** to Applications.
 2. Connect your iPhone via USB and tap **Trust This Computer**.
 3. Pick an App ID profile (**Full**, **Share Only**, or **Core**), sign in with your Apple ID + 6-digit 2FA code, and install.
 4. On first sideload: enable **Developer Mode** and trust your Apple ID in *Settings → General → VPN & Device Management*.
