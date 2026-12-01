@@ -70,7 +70,7 @@
 ### 4. Android (Direct `.apk`)
 1. Download [FlowDownload-v2.0.0.apk](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.apk) (`arm64-v8a` &amp; `x86_64`, Android 8.0+).
 2. Open the `.apk` on your Android device and allow *Install unknown apps* if prompted.
-3. Optional SHA-256 check: `2a4638759a8ede2a1a64ba6ff4742b5214481100b05a864aed755767f1d85726`.
+3. Optional SHA-256 check: `612dc00ff89cabc2efeaeb0095765d3671ff744b05aa979773f50dc0279028d3`.
 
 ### iOS 3-App-ID Budget & 7-Day Refresh
 
@@ -141,6 +141,6 @@ flowchart LR
 
 ## Privacy & Verification
 
-- **No telemetry or analytics:** Downloads, browser tabs, AdGuard rules, and diagnostics stay strictly on-device.
-- **Android APK SHA-256:** `2a4638759a8ede2a1a64ba6ff4742b5214481100b05a864aed755767f1d85726`
+- **No telemetry or analytics:** Downloads, browser tabs, AdGuard rules, and diagnostics stay strictly on-device. Optional in-app update checks query the latest release once per day (toggleable in Settings) and never send personal data, device IDs, or download history.
+- **Android APK SHA-256:** `612dc00ff89cabc2efeaeb0095765d3671ff744b05aa979773f50dc0279028d3`
 - **Local Site Preview:** `python3 -m http.server 8080`
