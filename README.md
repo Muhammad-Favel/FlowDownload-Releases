@@ -65,12 +65,12 @@
 ### 3. iOS via Direct `.ipa` (TrollStore / Sideloadly / Feather)
 1. Download [FlowDownload-v2.0.0.ipa](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.ipa).
 2. Open the `.ipa` in **TrollStore** (permanent install on supported iOS versions) or sign with **Sideloadly** / **Feather**.
-3. Optional SHA-256 check: `1ab871cf94a972188ba62d4d3d9e0fe6d39bac29e41b11ddf269f0b6093952b7`.
+3. Optional SHA-256 check: `80252a855cb3d68d498e25dfaf633d078fdcfb650336050ddd98ba0a53804823`.
 
 ### 4. Android (Direct `.apk`)
 1. Download [FlowDownload-v2.0.0.apk](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.apk) (`arm64-v8a` &amp; `x86_64`, Android 8.0+).
 2. Open the `.apk` on your Android device and allow *Install unknown apps* if prompted.
-3. Optional SHA-256 check: `11d24c472c81ed0e8836664ff14b4341868def958ab3b85d896186fb3c3b4720`.
+3. Optional SHA-256 check: `2a4638759a8ede2a1a64ba6ff4742b5214481100b05a864aed755767f1d85726`.
 
 ### iOS 3-App-ID Budget & 7-Day Refresh
 
@@ -142,5 +142,5 @@ flowchart LR
 ## Privacy & Verification
 
 - **No telemetry or analytics:** Downloads, browser tabs, AdGuard rules, and diagnostics stay strictly on-device.
-- **Android APK SHA-256:** `11d24c472c81ed0e8836664ff14b4341868def958ab3b85d896186fb3c3b4720`
+- **Android APK SHA-256:** `2a4638759a8ede2a1a64ba6ff4742b5214481100b05a864aed755767f1d85726`
 - **Local Site Preview:** `python3 -m http.server 8080`
