@@ -47,7 +47,7 @@
 | **iOS** (`17.0+`) | **Desktop USB Installer** (Windows) | `.exe` / `.msi` | `5.3 MB` | [Download Windows Installer](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/download/v0.1.0/FlowDownload-Installer-v0.1.0-windows-x64.exe) |
 | **iOS** (`17.0+`) | **Desktop USB Installer** (macOS) | `.dmg` | `7.6 MB` | [Download macOS Installer](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/download/v0.1.0/FlowDownload-Installer-v0.1.0-macos-arm64.dmg) |
 | **iOS** (`17.0+`) | **Direct IPA** (TrollStore / Sideloadly / Feather) | `.ipa` | `12.7 MB` | [Download FlowDownload-v2.0.0.ipa](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.ipa) |
-| **Android** (`8.0+`) | **Direct APK** (`arm64-v8a` &amp; `x86_64`) | `.apk` | `26.4 MB` | [Download FlowDownload-v1.0.0.apk](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v1.0.0/FlowDownload-v1.0.0.apk) |
+| **Android** (`8.0+`) | **Direct APK** (`arm64-v8a` &amp; `x86_64`) | `.apk` | `26.4 MB` | [Download FlowDownload-v2.0.0.apk](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.apk) |
 
 ### 1. iOS via Windows (Desktop USB Installer)
 1. Ensure **Apple Devices** (or iTunes) is installed on Windows for Apple USB driver support.
@@ -68,9 +68,9 @@
 3. Optional SHA-256 check: `97b35aaba90606c965830cb20fc7c0942b9d84ed868c63a9921d20e7f4e90942`.
 
 ### 4. Android (Direct `.apk`)
-1. Download [FlowDownload-v1.0.0.apk](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v1.0.0/FlowDownload-v1.0.0.apk) (`arm64-v8a` &amp; `x86_64`, Android 8.0+).
+1. Download [FlowDownload-v2.0.0.apk](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.apk) (`arm64-v8a` &amp; `x86_64`, Android 8.0+).
 2. Open the `.apk` on your Android device and allow *Install unknown apps* if prompted.
-3. Optional SHA-256 check: `f79abc2f18d80419d4081728ede0f6ed8432c0f83838cee5210a40b4675434f1`.
+3. Optional SHA-256 check: `11d24c472c81ed0e8836664ff14b4341868def958ab3b85d896186fb3c3b4720`.
 
 ### iOS 3-App-ID Budget & 7-Day Refresh
 
@@ -142,5 +142,5 @@ flowchart LR
 ## Privacy & Verification
 
 - **No telemetry or analytics:** Downloads, browser tabs, AdGuard rules, and diagnostics stay strictly on-device.
-- **Android APK SHA-256:** `f79abc2f18d80419d4081728ede0f6ed8432c0f83838cee5210a40b4675434f1`
+- **Android APK SHA-256:** `11d24c472c81ed0e8836664ff14b4341868def958ab3b85d896186fb3c3b4720`
 - **Local Site Preview:** `python3 -m http.server 8080`
