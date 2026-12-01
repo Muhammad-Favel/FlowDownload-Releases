@@ -28,6 +28,16 @@
       ],
       "versions": [
         {
+          "version": "2.0.0",
+          "buildVersion": "2",
+          "date": "2026-12-01",
+          "size": 12727282,
+          "sha256": "97b35aaba90606c965830cb20fc7c0942b9d84ed868c63a9921d20e7f4e90942",
+          "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.ipa",
+          "localizedDescription": "FlowDownload v2.0.0: adaptive Wi-Fi + Cellular Boost, background continuation, download scheduling & queue concurrency, smart folder routing, torrent tracker/piece controls, and browser UX upgrades.",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.0",
           "buildVersion": "1",
           "date": "2026-11-20",

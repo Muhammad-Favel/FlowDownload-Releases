@@ -12,8 +12,8 @@
   <a href="https://muhammad-favel.github.io/FlowDownload-Releases/">
     <img src="https://img.shields.io/badge/Website-Live-1496FF?style=for-the-badge" alt="Website" />
   </a>
-  <a href="https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/tag/v1.0.0">
-    <img src="https://img.shields.io/badge/Release-v1.0.0-2DD4A8?style=for-the-badge" alt="Release v1.0.0" />
+  <a href="https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/tag/v2.0.0">
+    <img src="https://img.shields.io/badge/Release-v2.0.0-2DD4A8?style=for-the-badge" alt="Release v2.0.0" />
   </a>
   <a href="https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/tag/v0.1.0">
     <img src="https://img.shields.io/badge/Desktop%20USB%20Installer-v0.1.0-111827?style=for-the-badge" alt="Desktop USB Installer" />
@@ -46,7 +46,7 @@
 | :--- | :--- | :--- | :---: | :--- |
 | **iOS** (`17.0+`) | **Desktop USB Installer** (Windows) | `.exe` / `.msi` | `5.3 MB` | [Download Windows Installer](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/download/v0.1.0/FlowDownload-Installer-v0.1.0-windows-x64.exe) |
 | **iOS** (`17.0+`) | **Desktop USB Installer** (macOS) | `.dmg` | `7.6 MB` | [Download macOS Installer](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/download/v0.1.0/FlowDownload-Installer-v0.1.0-macos-arm64.dmg) |
-| **iOS** (`17.0+`) | **Direct IPA** (TrollStore / Sideloadly / Feather) | `.ipa` | `12.6 MB` | [Download FlowDownload-v1.0.0.ipa](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v1.0.0/FlowDownload-v1.0.0.ipa) |
+| **iOS** (`17.0+`) | **Direct IPA** (TrollStore / Sideloadly / Feather) | `.ipa` | `12.7 MB` | [Download FlowDownload-v2.0.0.ipa](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.ipa) |
 | **Android** (`8.0+`) | **Direct APK** (`arm64-v8a` &amp; `x86_64`) | `.apk` | `26.4 MB` | [Download FlowDownload-v1.0.0.apk](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v1.0.0/FlowDownload-v1.0.0.apk) |
 
 ### 1. iOS via Windows (Desktop USB Installer)
@@ -63,8 +63,9 @@
 4. On first sideload: enable **Developer Mode** and trust your Apple ID in *Settings → General → VPN & Device Management*.
 
 ### 3. iOS via Direct `.ipa` (TrollStore / Sideloadly / Feather)
-1. Download [FlowDownload-v1.0.0.ipa](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v1.0.0/FlowDownload-v1.0.0.ipa).
+1. Download [FlowDownload-v2.0.0.ipa](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.ipa).
 2. Open the `.ipa` in **TrollStore** (permanent install on supported iOS versions) or sign with **Sideloadly** / **Feather**.
+3. Optional SHA-256 check: `97b35aaba90606c965830cb20fc7c0942b9d84ed868c63a9921d20e7f4e90942`.
 
 ### 4. Android (Direct `.apk`)
 1. Download [FlowDownload-v1.0.0.apk](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v1.0.0/FlowDownload-v1.0.0.apk) (`arm64-v8a` &amp; `x86_64`, Android 8.0+).
