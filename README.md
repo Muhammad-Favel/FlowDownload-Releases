@@ -65,7 +65,7 @@
 ### 3. iOS via Direct `.ipa` (TrollStore / Sideloadly / Feather)
 1. Download [FlowDownload-v2.0.0.ipa](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.ipa).
 2. Open the `.ipa` in **TrollStore** (permanent install on supported iOS versions) or sign with **Sideloadly** / **Feather**.
-3. Optional SHA-256 check: `5fd949cac032fde73d482a58bebe9fb10572eb0b40a81321d78868acf4e8a731`.
+3. Optional SHA-256 check: `0ed104b40645fc9590ef794782ffe68ce3a29938df042be73321e8743bee3fc5`.
 
 ### 4. Android (Direct `.apk`)
 1. Download [FlowDownload-v2.0.0.apk](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.apk) (`arm64-v8a` &amp; `x86_64`, Android 8.0+).

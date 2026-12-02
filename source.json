@@ -20,10 +20,10 @@
       "tintColor": "#1496FF",
       "category": "utilities",
       "version": "2.0.0",
-      "versionDate": "2026-12-01",
-      "versionDescription": "FlowDownload v2.0.0: adaptive Wi-Fi + Cellular Boost with IPv6, iOS 26 Live Progress & background retention fix, 1-5 concurrent downloads, MB/s & Mbps toggle, update expired links, magnet lookup without pausing active torrents, and fast-resume spot check.",
+      "versionDate": "2026-12-02",
+      "versionDescription": "FlowDownload v2.0.0: adaptive Wi-Fi + Cellular Boost with IPv6, iOS 26 Live Progress & background retention fix, 1-5 concurrent downloads, MB/s & Mbps toggle, update expired links, magnet lookup without pausing active torrents, constant-memory fast-resume & SHA-256 verification (fixes 3 GB OOM), and same-version IPA update detection.",
       "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.ipa",
-      "size": 12766228,
+      "size": 12776059,
       "screenshots": [
         "https://muhammad-favel.github.io/FlowDownload-Releases/assets/screenshots/boost-direct.jpg",
         "https://muhammad-favel.github.io/FlowDownload-Releases/assets/screenshots/boost-torrent.jpg",
@@ -35,11 +35,11 @@
         {
           "version": "2.0.0",
           "buildVersion": "2",
-          "date": "2026-12-01",
-          "size": 12766228,
-          "sha256": "5fd949cac032fde73d482a58bebe9fb10572eb0b40a81321d78868acf4e8a731",
+          "date": "2026-12-02",
+          "size": 12776059,
+          "sha256": "0ed104b40645fc9590ef794782ffe68ce3a29938df042be73321e8743bee3fc5",
           "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.ipa",
-          "localizedDescription": "FlowDownload v2.0.0: adaptive Wi-Fi + Cellular Boost with IPv6, iOS 26 Live Progress & background retention fix, 1-5 concurrent downloads, MB/s & Mbps toggle, update expired links, magnet lookup without pausing active torrents, and fast-resume spot check.",
+          "localizedDescription": "FlowDownload v2.0.0: adaptive Wi-Fi + Cellular Boost with IPv6, iOS 26 Live Progress & background retention fix, 1-5 concurrent downloads, MB/s & Mbps toggle, update expired links, magnet lookup without pausing active torrents, constant-memory fast-resume & SHA-256 verification (fixes 3 GB OOM), and same-version IPA update detection.",
           "minOSVersion": "17.0"
         },
         {
