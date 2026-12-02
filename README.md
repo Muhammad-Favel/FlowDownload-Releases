@@ -46,7 +46,7 @@
 | :--- | :--- | :--- | :---: | :--- |
 | **iOS** (`17.0+`) | **Desktop USB Installer** (Windows) | `.exe` / `.msi` | `5.3 MB` | [Download Windows Installer](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/download/v0.2.0/FlowDownload-Installer-v0.2.0-windows-x64.exe) |
 | **iOS** (`17.0+`) | **Desktop USB Installer** (macOS) | `.dmg` | `7.6 MB` | [Download macOS Installer](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/download/v0.2.0/FlowDownload-Installer-v0.2.0-macos-arm64.dmg) |
-| **iOS** (`17.0+`) | **Direct IPA** (TrollStore / Sideloadly / Feather) | `.ipa` | `12.7 MB` | [Download FlowDownload-v2.0.0.ipa](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.ipa) |
+| **iOS** (`17.0+`) | **Direct IPA** (TrollStore / Sideloadly / Feather) | `.ipa` | `12.8 MB` | [Download FlowDownload-v2.0.0.ipa](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.ipa) |
 | **Android** (`8.0+`) | **Direct APK** (`arm64-v8a` &amp; `x86_64`) | `.apk` | `26.4 MB` | [Download FlowDownload-v2.0.0.apk](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.apk) |
 
 ### 1. iOS via Windows (Desktop USB Installer)
@@ -65,7 +65,7 @@
 ### 3. iOS via Direct `.ipa` (TrollStore / Sideloadly / Feather)
 1. Download [FlowDownload-v2.0.0.ipa](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.ipa).
 2. Open the `.ipa` in **TrollStore** (permanent install on supported iOS versions) or sign with **Sideloadly** / **Feather**.
-3. Optional SHA-256 check: `80252a855cb3d68d498e25dfaf633d078fdcfb650336050ddd98ba0a53804823`.
+3. Optional SHA-256 check: `5fd949cac032fde73d482a58bebe9fb10572eb0b40a81321d78868acf4e8a731`.
 
 ### 4. Android (Direct `.apk`)
 1. Download [FlowDownload-v2.0.0.apk](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.apk) (`arm64-v8a` &amp; `x86_64`, Android 8.0+).
