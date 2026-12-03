@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FlowDownload — Multi-path iOS download manager and torrent client</title>
-  <meta name="description" content="Bond Wi-Fi and Cellular into one iOS download stream, run native torrents, and write directly to external USB storage.">
+  <title>FlowDownload — Multi-path iOS &amp; Android download manager and torrent client</title>
+  <meta name="description" content="Bond Wi-Fi and Cellular into one download stream on iOS and Android, run native torrents, write directly to external USB storage, and verify SHA-256 checksums.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="FlowDownload — Multi-path iOS &amp; Android download manager">
   <meta property="og:description" content="Bond Wi-Fi and Cellular into one download stream, run native torrents, export to external USB drives, and verify SHA-256 checksums.">
@@ -22,6 +22,7 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#top">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="FlowDownload home">
@@ -54,7 +55,7 @@
             <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
           </svg>
         </button>
-        <a class="btn btn-nav" href="#install">Get IPA</a>
+        <a class="btn btn-nav" href="#install">Download</a>
         <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" id="menuToggle">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <line x1="4" y1="7" x2="20" y2="7"></line>
@@ -97,8 +98,8 @@
 
           <p class="hero-note">
             <span class="mono" id="heroVersion">v2.0.0</span> ·
-            <a href="#install-ios" class="text-link">iOS IPA (<span id="heroSize">12.8 MB</span>)</a> ·
-            <a href="#install-android" class="text-link">Android APK (26.4 MB)</a>
+            <a href="#install-ios" class="text-link">iOS IPA (<span id="heroSize">13.0 MB</span>)</a> ·
+            <a href="#install-android" class="text-link">Android APK (26.5 MB)</a>
           </p>
         </div>
 
@@ -112,12 +113,13 @@
                   <span>FlowDownload</span>
                 </div>
                 <div class="lane-switcher" role="tablist" aria-label="Preview transport mode">
-                  <button type="button" class="lane-tab" data-mode="wifi" role="tab" aria-selected="false">Wi-Fi</button>
-                  <button type="button" class="lane-tab" data-mode="cellular" role="tab" aria-selected="false">Cellular</button>
-                  <button type="button" class="lane-tab is-active" data-mode="boost" role="tab" aria-selected="true">Boost</button>
+                  <button type="button" class="lane-tab" id="laneTabWifi" data-mode="wifi" role="tab" aria-selected="false" aria-controls="lanePreviewPanel" tabindex="-1">Wi-Fi</button>
+                  <button type="button" class="lane-tab" id="laneTabCellular" data-mode="cellular" role="tab" aria-selected="false" aria-controls="lanePreviewPanel" tabindex="-1">Cellular</button>
+                  <button type="button" class="lane-tab is-active" id="laneTabBoost" data-mode="boost" role="tab" aria-selected="true" aria-controls="lanePreviewPanel" tabindex="0">Boost</button>
                 </div>
               </div>
 
+              <div id="lanePreviewPanel" role="tabpanel" aria-labelledby="laneTabBoost">
               <!-- Integrated Vector Dual-Stream & Live Waveform -->
               <div class="telemetry-deck">
                 <div class="telemetry-head">
@@ -186,6 +188,7 @@
                     <span class="mono lane-val" id="previewConn">6 active · 57 reused</span>
                   </div>
                 </div>
+              </div>
               </div>
             </div>
           </div>
@@ -321,8 +324,8 @@
     <section class="section" id="capabilities">
       <div class="container">
         <div class="section-head" data-reveal>
-          <h2>Built for large files on iOS</h2>
-          <p>Every subsystem is tuned for unreliable mobile links, slow USB flash drives, and background continuity.</p>
+          <h2>Built for large files on mobile</h2>
+          <p>Every subsystem is tuned for unreliable mobile links, slow USB flash drives, and background continuity across iOS and Android.</p>
         </div>
 
         <div class="cap-grid">
@@ -396,8 +399,8 @@
         <div class="install-panel" id="install-ios" data-reveal>
           <div class="install-header">
             <div class="install-tabs" role="tablist" aria-label="iOS install method">
-              <button type="button" class="install-tab is-active" data-install="usb" role="tab" aria-selected="true">iOS · Desktop USB</button>
-              <button type="button" class="install-tab" data-install="direct" role="tab" aria-selected="false">iOS · Direct IPA</button>
+              <button type="button" class="install-tab is-active" id="installTabUsb" data-install="usb" role="tab" aria-selected="true" aria-controls="installPaneUsb" tabindex="0">iOS · Desktop USB</button>
+              <button type="button" class="install-tab" id="installTabDirect" data-install="direct" role="tab" aria-selected="false" aria-controls="installPaneDirect" tabindex="-1">iOS · Direct IPA</button>
             </div>
 
             <div class="repo-url-bar">
@@ -406,7 +409,7 @@
           </div>
 
           <div class="install-body">
-            <div class="install-pane is-active" data-pane="usb">
+            <div class="install-pane is-active" id="installPaneUsb" data-pane="usb" role="tabpanel" aria-labelledby="installTabUsb">
               <ol class="steps-list">
                 <li>Download <strong>FlowDownload Installer</strong> for Windows or macOS and connect your iPhone via USB.</li>
                 <li>Choose an App ID profile (<strong>Full</strong> 3 IDs, <strong>Share Only</strong> 2 IDs, or <strong>Core</strong> 1 ID) and sign in with your Apple ID.</li>
@@ -420,15 +423,15 @@
               <p class="install-hint">Windows requires Apple Devices or iTunes installed for USB drivers. <a href="https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/tag/v0.2.0" target="_blank" rel="noopener" class="text-link">All installer downloads (.MSI / source)</a>.</p>
             </div>
 
-            <div class="install-pane" data-pane="direct" hidden>
+            <div class="install-pane" id="installPaneDirect" data-pane="direct" role="tabpanel" aria-labelledby="installTabDirect" hidden>
               <ol class="steps-list">
                 <li>Download the latest <code>.ipa</code> package directly from GitHub Releases.</li>
                 <li>Open the file in <strong>TrollStore</strong> (permanent install) or sign it with <strong>Sideloadly</strong> / <strong>Feather</strong>.</li>
-                <li>Verify the <code>.sha256</code> checksum from the release page before installing.</li>
+                <li>Verify SHA-256: <code id="ipaSha256Code">02187669d0299657ff95a2c66aa28f9a4c448d94047d47e3d872532dfe3f95b1</code> <button type="button" class="btn btn-copy" data-copy-target="ipaSha256Code" aria-label="Copy iOS IPA SHA-256 checksum">Copy</button></li>
               </ol>
               <div class="install-cta-row">
                 <a class="btn btn-primary" id="paneDirectLink" href="https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.ipa">Download .IPA</a>
-                <span class="mono release-meta" id="releaseMetaDirect">Version 2.0.0 · 12.8 MB · iOS 17.0+</span>
+                <span class="mono release-meta" id="releaseMetaDirect">Version 2.0.0 · 13.0 MB · iOS 17.0+</span>
               </div>
             </div>
           </div>
@@ -449,11 +452,11 @@
               <ol class="steps-list">
                 <li>Download the signed <code>FlowDownload-v2.0.0.apk</code> built separately for Android (<code>arm64-v8a</code> &amp; <code>x86_64</code>).</li>
                 <li>Open the <code>.apk</code> on your Android phone or tablet (enable <em>Install unknown apps</em> if prompted).</li>
-                <li>Verify SHA-256: <code>612dc00ff89cabc2efeaeb0095765d3671ff744b05aa979773f50dc0279028d3</code>.</li>
+                <li>Verify SHA-256: <code id="apkSha256Code">612dc00ff89cabc2efeaeb0095765d3671ff744b05aa979773f50dc0279028d3</code> <button type="button" class="btn btn-copy" data-copy-target="apkSha256Code" aria-label="Copy Android APK SHA-256 checksum">Copy</button></li>
               </ol>
               <div class="install-cta-row">
                 <a class="btn btn-primary" id="paneAndroidLink" href="https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.apk">Download Android .APK</a>
-                <span class="mono release-meta" id="releaseMetaAndroid">Version 2.0.0 · 26.4 MB · Android 8.0+ (arm64 &amp; x86_64)</span>
+                <span class="mono release-meta" id="releaseMetaAndroid">Version 2.0.0 · 26.5 MB · Android 8.0+ (arm64 &amp; x86_64)</span>
               </div>
               <p class="install-hint">Separate native Android app with <code>ConnectivityManager</code> Wi-Fi + Cellular Boost, SAF USB OTG export, AdGuard WebView browser, and NDK <code>libtorrent</code>.</p>
             </div>

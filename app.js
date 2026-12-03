@@ -39,7 +39,7 @@
   }
 
   const formatBytes = (bytes) => {
-    if (!bytes || Number.isNaN(bytes)) return "56.0 MB";
+    if (!bytes || Number.isNaN(bytes)) return "13.0 MB";
     return `${(bytes / 1_000_000).toFixed(1)} MB`;
   };
 
@@ -58,13 +58,18 @@
       if (heroVersion) heroVersion.textContent = versionLabel;
       if (heroSize) heroSize.textContent = sizeLabel;
 
-      const metaText = `Version ${latest.version} · ${sizeLabel} · iOS ${latest.minOSVersion || "16.0"}+`;
+      const metaText = `Version ${latest.version} · ${sizeLabel} · iOS ${latest.minOSVersion || "17.0"}+`;
       const releaseMetaDirect = document.getElementById("releaseMetaDirect");
       if (releaseMetaDirect) releaseMetaDirect.textContent = metaText;
 
       const ipaHref = latest.downloadURL || "#install";
       const paneDirectLink = document.getElementById("paneDirectLink");
       if (paneDirectLink) paneDirectLink.href = ipaHref;
+
+      const ipaSha256Code = document.getElementById("ipaSha256Code");
+      if (ipaSha256Code && latest.sha256) {
+        ipaSha256Code.textContent = latest.sha256;
+      }
     })
     .catch(() => {});
 
@@ -97,16 +102,50 @@
     animateBenchmark();
   }
 
-  // Mobile nav toggle
+  // Mobile nav toggle + auto-close on link tap or Escape
   const menuToggle = document.getElementById("menuToggle");
   const mobileNav = document.getElementById("mobileNav");
   if (menuToggle && mobileNav) {
+    const closeMobileNav = (returnFocus = false) => {
+      if (mobileNav.hidden) return;
+      mobileNav.hidden = true;
+      menuToggle.setAttribute("aria-expanded", "false");
+      if (returnFocus) menuToggle.focus();
+    };
+
     menuToggle.addEventListener("click", () => {
       const open = mobileNav.hidden;
       mobileNav.hidden = !open;
       menuToggle.setAttribute("aria-expanded", String(open));
     });
+
+    mobileNav.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => closeMobileNav(false));
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeMobileNav(true);
+    });
   }
+
+  // Helper for WAI-ARIA arrow-key navigation across a tablist
+  const enableTablistKeyboardNav = (tablist, activateTab) => {
+    const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
+    if (!tabs.length) return;
+    tablist.addEventListener("keydown", (event) => {
+      const index = tabs.indexOf(document.activeElement);
+      if (index === -1) return;
+      let nextIndex = null;
+      if (event.key === "ArrowRight") nextIndex = (index + 1) % tabs.length;
+      else if (event.key === "ArrowLeft") nextIndex = (index - 1 + tabs.length) % tabs.length;
+      else if (event.key === "Home") nextIndex = 0;
+      else if (event.key === "End") nextIndex = tabs.length - 1;
+      if (nextIndex === null) return;
+      event.preventDefault();
+      tabs[nextIndex].focus();
+      activateTab(tabs[nextIndex]);
+    });
+  };
 
   // Hero Boost mode preview switcher + SVG stream state
   const modeSnapshots = {
@@ -151,53 +190,98 @@
     }
   };
 
-  document.querySelectorAll(".lane-tab").forEach((tab) => {
-    tab.addEventListener("click", () => {
-      const mode = tab.dataset.mode;
-      const snap = modeSnapshots[mode];
-      if (!snap) return;
+  const activateLaneTab = (tab) => {
+    const mode = tab.dataset.mode;
+    const snap = modeSnapshots[mode];
+    if (!snap) return;
 
-      document.querySelectorAll(".lane-tab").forEach((btn) => {
-        const active = btn === tab;
-        btn.classList.toggle("is-active", active);
-        btn.setAttribute("aria-selected", String(active));
-      });
-
-      document.getElementById("previewFileMeta").textContent = snap.meta;
-      document.getElementById("previewTotalSpeed").textContent = snap.total;
-      document.getElementById("previewPct").textContent = snap.pct;
-      document.getElementById("previewWifiSpeed").textContent = snap.wifi;
-      document.getElementById("previewCellSpeed").textContent = snap.cell;
-      document.getElementById("previewConn").textContent = snap.conn;
-      document.getElementById("previewBarWifi").style.width = snap.wifiPct;
-      document.getElementById("previewBarCell").style.width = snap.cellPct;
-
-      const hud = document.getElementById("hudEfficiency");
-      const svgWifi = document.getElementById("svgStreamWifi");
-      const svgCell = document.getElementById("svgStreamCell");
-      if (hud) hud.textContent = snap.hud;
-      if (svgWifi) svgWifi.style.opacity = snap.wifiOpacity;
-      if (svgCell) svgCell.style.opacity = snap.cellOpacity;
+    document.querySelectorAll(".lane-tab").forEach((btn) => {
+      const active = btn === tab;
+      btn.classList.toggle("is-active", active);
+      btn.setAttribute("aria-selected", String(active));
+      btn.setAttribute("tabindex", active ? "0" : "-1");
     });
+
+    const lanePanel = document.getElementById("lanePreviewPanel");
+    if (lanePanel && tab.id) {
+      lanePanel.setAttribute("aria-labelledby", tab.id);
+    }
+
+    document.getElementById("previewFileMeta").textContent = snap.meta;
+    document.getElementById("previewTotalSpeed").textContent = snap.total;
+    document.getElementById("previewPct").textContent = snap.pct;
+    document.getElementById("previewWifiSpeed").textContent = snap.wifi;
+    document.getElementById("previewCellSpeed").textContent = snap.cell;
+    document.getElementById("previewConn").textContent = snap.conn;
+    document.getElementById("previewBarWifi").style.width = snap.wifiPct;
+    document.getElementById("previewBarCell").style.width = snap.cellPct;
+
+    const hud = document.getElementById("hudEfficiency");
+    const svgWifi = document.getElementById("svgStreamWifi");
+    const svgCell = document.getElementById("svgStreamCell");
+    if (hud) hud.textContent = snap.hud;
+    if (svgWifi) svgWifi.style.opacity = snap.wifiOpacity;
+    if (svgCell) svgCell.style.opacity = snap.cellOpacity;
+  };
+
+  document.querySelectorAll(".lane-tab").forEach((tab) => {
+    tab.addEventListener("click", () => activateLaneTab(tab));
   });
+  const laneSwitcher = document.querySelector('.lane-switcher[role="tablist"]');
+  if (laneSwitcher) enableTablistKeyboardNav(laneSwitcher, activateLaneTab);
 
   // Install method tabs (scoped per .install-panel so iOS tabs never hide Android)
-  document.querySelectorAll(".install-tab[data-install]").forEach((tab) => {
-    tab.addEventListener("click", () => {
-      const target = tab.dataset.install;
-      const panel = tab.closest(".install-panel");
-      if (!panel) return;
+  const activateInstallTab = (tab) => {
+    const target = tab.dataset.install;
+    const panel = tab.closest(".install-panel");
+    if (!panel) return;
 
-      panel.querySelectorAll(".install-tab[data-install]").forEach((btn) => {
-        const active = btn === tab;
-        btn.classList.toggle("is-active", active);
-        btn.setAttribute("aria-selected", String(active));
-      });
-      panel.querySelectorAll(".install-pane[data-pane]").forEach((pane) => {
-        const match = pane.dataset.pane === target;
-        pane.hidden = !match;
-        pane.classList.toggle("is-active", match);
-      });
+    panel.querySelectorAll(".install-tab[data-install]").forEach((btn) => {
+      const active = btn === tab;
+      btn.classList.toggle("is-active", active);
+      btn.setAttribute("aria-selected", String(active));
+      btn.setAttribute("tabindex", active ? "0" : "-1");
+    });
+    panel.querySelectorAll(".install-pane[data-pane]").forEach((pane) => {
+      const match = pane.dataset.pane === target;
+      pane.hidden = !match;
+      pane.classList.toggle("is-active", match);
+    });
+  };
+
+  document.querySelectorAll(".install-tab[data-install]").forEach((tab) => {
+    tab.addEventListener("click", () => activateInstallTab(tab));
+  });
+  document.querySelectorAll('.install-tabs[role="tablist"]').forEach((tablist) => {
+    enableTablistKeyboardNav(tablist, activateInstallTab);
+  });
+
+  // One-click SHA-256 copy buttons
+  document.querySelectorAll("[data-copy-target]").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const targetEl = document.getElementById(btn.dataset.copyTarget);
+      const value = targetEl?.textContent?.trim();
+      if (!value) return;
+
+      try {
+        await navigator.clipboard.writeText(value);
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(targetEl);
+        const sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        document.execCommand("copy");
+        sel.removeAllRanges();
+      }
+
+      const original = btn.textContent;
+      btn.textContent = "Copied";
+      btn.classList.add("is-copied");
+      window.setTimeout(() => {
+        btn.textContent = original;
+        btn.classList.remove("is-copied");
+      }, 1600);
     });
   });
 
