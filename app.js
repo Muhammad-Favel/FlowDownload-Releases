@@ -39,7 +39,7 @@
   }
 
   const formatBytes = (bytes) => {
-    if (!bytes || Number.isNaN(bytes)) return "13.0 MB";
+    if (!bytes || Number.isNaN(bytes)) return "13.3 MB";
     return `${(bytes / 1_000_000).toFixed(1)} MB`;
   };
 
