@@ -19,11 +19,11 @@
       "iconURL": "https://muhammad-favel.github.io/FlowDownload-Releases/assets/app-icon.png",
       "tintColor": "#1496FF",
       "category": "utilities",
-      "version": "2.0.0",
-      "versionDate": "2026-12-03T14:01:55Z",
-      "versionDescription": "FlowDownload v2.0.0: adaptive Wi-Fi + Cellular Boost with IPv6, iOS 26 Live Progress & background retention fix, 1-5 concurrent downloads, MB/s & Mbps toggle, update expired links, magnet lookup without pausing active torrents, constant-memory fast-resume & SHA-256 verification (fixes 3 GB OOM), and same-version IPA update detection.",
-      "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.ipa",
-      "size": 13268626,
+      "version": "3.0.0",
+      "versionDate": "2026-12-25T11:44:45Z",
+      "versionDescription": "FlowDownload 3.0.0 adds Maximum Speed, Balanced and Data Saver modes for Boost. Parallel requests adapt to congestion, recover interrupted ranges and support multiple sources for downloads with a known SHA-256 checksum.",
+      "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v3.0.0/FlowDownload-v3.0.0.ipa",
+      "size": 13401084,
       "screenshots": [
         "https://muhammad-favel.github.io/FlowDownload-Releases/assets/screenshots/boost-direct.jpg",
         "https://muhammad-favel.github.io/FlowDownload-Releases/assets/screenshots/boost-torrent.jpg",
@@ -32,6 +32,16 @@
         "https://muhammad-favel.github.io/FlowDownload-Releases/assets/screenshots/file-verified.jpg"
       ],
       "versions": [
+        {
+          "version": "3.0.0",
+          "buildVersion": "8",
+          "date": "2026-12-25T11:44:45Z",
+          "size": 13401084,
+          "sha256": "034b2462c4a6835966757d69eb756f0858648a850b0a369abe9472ffe041f0c9",
+          "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v3.0.0/FlowDownload-v3.0.0.ipa",
+          "localizedDescription": "FlowDownload 3.0.0 adds Maximum Speed, Balanced and Data Saver modes for Boost. Parallel requests adapt to congestion, recover interrupted ranges and support multiple sources for downloads with a known SHA-256 checksum.",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.0",
           "buildVersion": "2",
