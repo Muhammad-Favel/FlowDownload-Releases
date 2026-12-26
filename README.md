@@ -46,7 +46,7 @@
 | :--- | :--- | :--- | :---: | :--- |
 | **iOS** (`17.0+`) | **Desktop USB Installer** (Windows x64) | `.exe` / `.msi` | `5.6 MB` / `8.5 MB` | [Download Windows Installer](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/download/v0.2.3/FlowDownload-Installer-v0.2.3-windows-x64.exe) |
 | **iOS** (`17.0+`) | **Desktop USB Installer** (macOS, Apple silicon) | `.dmg` | `8.1 MB` | [Download macOS Installer](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/download/v0.2.3/FlowDownload-Installer-v0.2.3-macos-arm64.dmg) |
-| **iOS** (`17.0+`) | **Direct IPA** (TrollStore / Sideloadly / Feather) | `.ipa` | `13.4 MB` | [Download FlowDownload-v3.0.0.ipa](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v3.0.0/FlowDownload-v3.0.0.ipa) |
+| **iOS** (`17.0+`) | **Direct IPA** (TrollStore / Sideloadly / Feather) | `.ipa` | `59.9 MB` | [Download FlowDownload-v3.0.0.ipa](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v3.0.0/FlowDownload-v3.0.0.ipa) |
 | **Android** (`8.0+`) | **Direct APK** (`arm64-v8a` &amp; `x86_64`) | `.apk` | `26.4 MB` | [Download FlowDownload-v2.0.0.apk](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.apk) |
 
 ### 1. iOS via Windows (Desktop USB Installer)
@@ -65,7 +65,7 @@
 ### 3. iOS via Direct `.ipa` (TrollStore / Sideloadly / Feather)
 1. Download [FlowDownload-v3.0.0.ipa](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v3.0.0/FlowDownload-v3.0.0.ipa).
 2. Open the `.ipa` in **TrollStore** (permanent install on supported iOS versions) or sign with **Sideloadly** / **Feather**.
-3. Optional SHA-256 check: `034b2462c4a6835966757d69eb756f0858648a850b0a369abe9472ffe041f0c9`.
+3. Optional SHA-256 check: `5d5751a4e9760297b1da0f24f079f7275fc5d909dec3b956642b255104a34d08`.
 
 ### 4. Android (Direct `.apk`)
 1. Download [FlowDownload-v2.0.0.apk](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.apk) (`arm64-v8a` &amp; `x86_64`, Android 8.0+).

@@ -20,10 +20,10 @@
       "tintColor": "#1496FF",
       "category": "utilities",
       "version": "3.0.0",
-      "versionDate": "2026-12-25T11:44:45Z",
-      "versionDescription": "FlowDownload 3.0.0 adds Maximum Speed, Balanced and Data Saver modes for Boost. Parallel requests adapt to congestion, recover interrupted ranges and support multiple sources for downloads with a known SHA-256 checksum.",
+      "versionDate": "2026-12-26T09:36:01Z",
+      "versionDescription": "Boost now shows estimated time remaining based on recent file progress. This update improves speed readings after retries and resumes, corrects progress percentages and the range map, and rounds torrent ETAs up to the displayed unit.",
       "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v3.0.0/FlowDownload-v3.0.0.ipa",
-      "size": 13401084,
+      "size": 59922750,
       "screenshots": [
         "https://muhammad-favel.github.io/FlowDownload-Releases/assets/screenshots/boost-direct.jpg",
         "https://muhammad-favel.github.io/FlowDownload-Releases/assets/screenshots/boost-torrent.jpg",
@@ -35,11 +35,11 @@
         {
           "version": "3.0.0",
           "buildVersion": "8",
-          "date": "2026-12-25T11:44:45Z",
-          "size": 13401084,
-          "sha256": "034b2462c4a6835966757d69eb756f0858648a850b0a369abe9472ffe041f0c9",
+          "date": "2026-12-26T09:36:01Z",
+          "size": 59922750,
+          "sha256": "5d5751a4e9760297b1da0f24f079f7275fc5d909dec3b956642b255104a34d08",
           "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v3.0.0/FlowDownload-v3.0.0.ipa",
-          "localizedDescription": "FlowDownload 3.0.0 adds Maximum Speed, Balanced and Data Saver modes for Boost. Parallel requests adapt to congestion, recover interrupted ranges and support multiple sources for downloads with a known SHA-256 checksum.",
+          "localizedDescription": "Boost now shows estimated time remaining based on recent file progress. This update improves speed readings after retries and resumes, corrects progress percentages and the range map, and rounds torrent ETAs up to the displayed unit.",
           "minOSVersion": "17.0"
         },
         {
