@@ -20,10 +20,10 @@
       "tintColor": "#1496FF",
       "category": "utilities",
       "version": "3.0.0",
-      "versionDate": "2026-12-26T09:36:01Z",
-      "versionDescription": "Boost now shows estimated time remaining based on recent file progress. This update improves speed readings after retries and resumes, corrects progress percentages and the range map, and rounds torrent ETAs up to the displayed unit.",
+      "versionDate": "2026-12-26T10:09:57Z",
+      "versionDescription": "When you resume in Maximum Speed mode, Boost gives previously active cellular data a first request if the allowance permits and at least 4 MiB remain. The download card explains when cellular is idle.",
       "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v3.0.0/FlowDownload-v3.0.0.ipa",
-      "size": 59922750,
+      "size": 59923958,
       "screenshots": [
         "https://muhammad-favel.github.io/FlowDownload-Releases/assets/screenshots/boost-direct.jpg",
         "https://muhammad-favel.github.io/FlowDownload-Releases/assets/screenshots/boost-torrent.jpg",
@@ -35,11 +35,11 @@
         {
           "version": "3.0.0",
           "buildVersion": "8",
-          "date": "2026-12-26T09:36:01Z",
-          "size": 59922750,
-          "sha256": "5d5751a4e9760297b1da0f24f079f7275fc5d909dec3b956642b255104a34d08",
+          "date": "2026-12-26T10:09:57Z",
+          "size": 59923958,
+          "sha256": "f110bcbd269e1556b93c7ee1a73a9b7b1c6dd65cae9d09eed3024e14c157e139",
           "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v3.0.0/FlowDownload-v3.0.0.ipa",
-          "localizedDescription": "Boost now shows estimated time remaining based on recent file progress. This update improves speed readings after retries and resumes, corrects progress percentages and the range map, and rounds torrent ETAs up to the displayed unit.",
+          "localizedDescription": "When you resume in Maximum Speed mode, Boost gives previously active cellular data a first request if the allowance permits and at least 4 MiB remain. The download card explains when cellular is idle.",
           "minOSVersion": "17.0"
         },
         {
